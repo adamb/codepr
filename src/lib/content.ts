@@ -135,18 +135,9 @@ export const developmentInquiries: InquiryType[] = [
 	{ value: 'development-other', label: 'Other development project' }
 ];
 
-export const workspaceInquiries: InquiryType[] = [
-	{ value: 'host-an-event', label: 'Host an event' },
-	{ value: 'workspace', label: 'Ask about meeting or event space' }
-];
-
 export const generalInquiry: InquiryType = { value: 'general', label: 'General question' };
 
-export const allInquiries: InquiryType[] = [
-	...developmentInquiries,
-	...workspaceInquiries,
-	generalInquiry
-];
+export const allInquiries: InquiryType[] = [...developmentInquiries, generalInquiry];
 
 export function inquiryLabel(value: string): string | undefined {
 	return allInquiries.find((i) => i.value === value)?.label;

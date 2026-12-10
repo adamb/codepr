@@ -31,7 +31,6 @@
 				<a href="#upcoming">Upcoming Events</a>
 				<a href="#past">Past Events</a>
 				<a href="#recurring">Recurring Events</a>
-				<a href="#hosting">Host Your Own Event</a>
 				<a href="#talks">Invited Tech Talks</a>
 			</nav>
 		</aside>
@@ -234,26 +233,15 @@
 				</ul>
 			</section>
 
-			<div class="bottom-grid">
-				<section id="hosting">
-					<h2>Host Your Own Event</h2>
-					<ul>
-						<li>Space open for meetups, workshops, hackathons, and study groups.</li>
-						<li>Events strengthening the local tech community can be hosted at <strong>little or no cost</strong>.</li>
-						<li>On-site support provided by Code Puerto Rico.</li>
-					</ul>
-				</section>
-
-				<section id="talks">
-					<h2>Invited Tech Talks</h2>
-					<ul>
-						<li>World-class entrepreneurs and innovators sharing journeys and lessons.</li>
-						<li>Topics: global impact companies (AI, medical tech, infrastructure).</li>
-						<li>Format: Presentation + Q&A.</li>
-						<li><strong>Status:</strong> Stay tuned for upcoming sessions.</li>
-					</ul>
-				</section>
-			</div>
+			<section id="talks" class="talks-alone">
+				<h2>Invited Tech Talks</h2>
+				<ul>
+					<li>World-class entrepreneurs and innovators sharing journeys and lessons.</li>
+					<li>Topics: global impact companies (AI, medical tech, infrastructure).</li>
+					<li>Format: Presentation + Q&A.</li>
+					<li><strong>Status:</strong> Stay tuned for upcoming sessions.</li>
+				</ul>
+			</section>
 
 		</div>
 	</div>

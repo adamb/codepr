@@ -37,7 +37,7 @@
 
 <SEO
 	title="About Us"
-	description="Code Puerto Rico is a San Juan software and AI development company and tech hub. Puerto Rico-based engineers, meeting and event space, and Holberton Coding School Puerto Rico under one roof."
+	description="Code Puerto Rico is a San Juan software and AI development company and tech hub. Puerto Rico-based engineers and Holberton Coding School Puerto Rico under one roof."
 	canonical="https://code.pr/about-us"
 />
 
@@ -55,7 +55,7 @@
 				<h2>About Code Puerto Rico</h2>
 				<p class="lead">Code Puerto Rico is a San Juan-based technology company and tech hub. <a href="/development">Code Puerto Rico Development</a> hires and works with Puerto Rico-based engineers to build custom software, AI-enabled systems and integrations for businesses.</p>
 				<p>The company grew out of a developer community. We built that community and a talent pipeline first, and that engineering capacity is now applied to commercial software and AI projects.</p>
-				<p>We share one building at 1550 PR-25 in San Juan. <a href="https://www.holbertonschoolpr.com" target="_blank" rel="noopener">Holberton Coding School Puerto Rico</a> provides technical education and talent development there, and Code PR also offers <a href="/pricing">meeting and event space</a> for the local technology and business community.</p>
+				<p>We share one building at 1550 PR-25 in San Juan with <a href="https://www.holbertonschoolpr.com" target="_blank" rel="noopener">Holberton Coding School Puerto Rico</a>, which provides technical education and talent development there.</p>
 				<p class="about-actions"><a href="/contactus?inquiry=custom-software" class="btn">Start a Software Project</a> <a href="/upcoming-events" class="btn btn-outline">See upcoming events</a></p>
 			</div>
 		</div>

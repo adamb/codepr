@@ -307,7 +307,7 @@ function deliverProject(client) {
 				</div>
 				<div class="tile">
 					<h3>Built in San Juan</h3>
-					<p>Our team works from 1550 PR-25, San Juan, where you can also book meeting space for project sessions.</p>
+					<p>Our team works from 1550 PR-25, San Juan, alongside Holberton Coding School Puerto Rico.</p>
 				</div>
 				<div class="tile">
 					<h3>Local impact</h3>
@@ -330,8 +330,7 @@ function deliverProject(client) {
 			</div>
 			<p>
 				<a href="https://www.holbertonschoolpr.com" target="_blank" rel="noopener">Holberton Coding School Puerto Rico →</a><br />
-				<a href="/workshops">Community workshops →</a><br />
-				<a href="/pricing">Meeting &amp; event space in San Juan →</a>
+				<a href="/workshops">Community workshops →</a>
 			</p>
 		</div>
 	</section>

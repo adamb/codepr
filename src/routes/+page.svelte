@@ -11,7 +11,7 @@
 		url: 'https://code.pr/',
 		logo: 'https://code.pr/images/logo.webp',
 		description:
-			'Software and AI development company and technology hub in San Juan, Puerto Rico. Builds custom software, AI-enabled systems and integrations with Puerto Rico-based engineers, and hosts meeting and event space.',
+			'Software and AI development company and technology hub in San Juan, Puerto Rico. Builds custom software, AI-enabled systems and integrations with Puerto Rico-based engineers.',
 		email: 'info@code.pr',
 		telephone: '+1-787-296-9300',
 		address: {
@@ -41,7 +41,7 @@
 
 <SEO
 	title="Software & AI Development in Puerto Rico | Code Puerto Rico"
-	description="Custom software, AI applications and integrations built by Puerto Rico-based engineers from our San Juan tech hub, plus meeting and event space."
+	description="Custom software, AI applications and integrations built by Puerto Rico-based engineers from our San Juan tech hub."
 	canonical="https://code.pr/"
 	{jsonLd}
 />
@@ -61,10 +61,7 @@
 				<a href="/contactus?inquiry=custom-software" class="btn btn-lg">Start a Software Project</a>
 				<a href="/development" class="btn btn-lg btn-ghost-white">See what we build</a>
 			</p>
-			<p class="hero-meta">
-				Built in San Juan · 1550 PR-25 · Also home to
-				<a href="/pricing">meeting and event space</a>
-			</p>
+			<p class="hero-meta">Built in San Juan · 1550 PR-25</p>
 		</div>
 	</div>
 </section>
@@ -142,7 +139,7 @@
 			<li>
 				<span class="story-step">1</span>
 				<h3>Community</h3>
-				<p>A tech hub in San Juan where developers, founders and teams meet, build and host events.</p>
+				<p>A tech hub in San Juan where developers, founders and teams meet and build.</p>
 			</li>
 			<li>
 				<span class="story-step">2</span>
@@ -199,30 +196,6 @@
 	</div>
 </section>
 
-<!-- Meeting & event space (secondary) -->
-<section class="workspace">
-	<div class="container workspace-inner">
-		<div class="workspace-text">
-			<p class="eyebrow">Our San Juan home</p>
-			<h2>Meet &amp; Host Events in San Juan</h2>
-			<p>
-				Code Puerto Rico combines a software development team with a physical tech hub in San
-				Juan. Beyond our engineering practice, we offer meeting space and event capacity for
-				groups of up to 75 people.
-			</p>
-			<p class="workspace-actions">
-				<a href="/pricing" class="btn btn-outline">Meeting &amp; Event Pricing</a>
-				<a href="/contactus?inquiry=host-an-event" class="btn btn-outline">Host an Event</a>
-			</p>
-		</div>
-		<ul class="workspace-facts">
-			<li><strong>Meeting space</strong> for client sessions and workshops</li>
-			<li><strong>Event space</strong> for groups of up to 75</li>
-			<li><strong>Tech hub</strong> shared with Holberton Coding School Puerto Rico</li>
-		</ul>
-	</div>
-</section>
-
 <!-- Education and community (separate from development) -->
 <section class="community">
 	<div class="community-shape"></div>
@@ -242,12 +215,12 @@
 				<a href="https://www.holbertonschoolpr.com" target="_blank" rel="noopener">Visit Holberton Puerto Rico →</a>
 			</div>
 			<div class="community-card">
-				<h3>Events, meetups &amp; workshops</h3>
+				<h3>Workshops</h3>
 				<p>
-					Lightning talks, hack nights, demo days and hands-on workshops that bring Puerto Rico's
-					tech community together in San Juan.
+					Hands-on learning sessions for students and builders in San Juan, separate from our
+					commercial engineering practice.
 				</p>
-				<a href="/upcoming-events">See upcoming events →</a>
+				<a href="/workshops">See workshops →</a>
 			</div>
 		</div>
 	</div>
@@ -345,7 +318,6 @@
 	.projects h2,
 	.community h2,
 	.ai-section h2,
-	.workspace h2,
 	.final-cta h2 {
 		font-size: clamp(1.7rem, 3.2vw, 2.5rem);
 		margin-bottom: 0.75rem;
@@ -609,44 +581,6 @@
 		font-size: 0.9rem;
 	}
 
-	/* Workspace */
-	.workspace {
-		padding: 64px 0;
-		background: #fff;
-		border-top: 1px solid var(--color-border);
-	}
-
-	.workspace-inner {
-		display: grid;
-		grid-template-columns: 1.4fr 1fr;
-		gap: 3rem;
-		align-items: center;
-	}
-
-	.workspace-text .eyebrow {
-		margin-bottom: 0.5rem;
-	}
-
-	.workspace-actions {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.75rem;
-		margin: 1.25rem 0 0;
-	}
-
-	.workspace-facts {
-		list-style: none;
-		margin: 0;
-		padding: 1.5rem;
-		background: var(--color-light);
-		border: 1px solid var(--color-border);
-		border-radius: var(--radius-lg);
-		display: flex;
-		flex-direction: column;
-		gap: 0.9rem;
-		font-size: 0.95rem;
-	}
-
 	/* Community */
 	.community {
 		position: relative;
@@ -718,7 +652,6 @@
 		}
 
 		.ai-grid,
-		.workspace-inner,
 		.community-grid {
 			grid-template-columns: 1fr;
 			gap: 2rem;

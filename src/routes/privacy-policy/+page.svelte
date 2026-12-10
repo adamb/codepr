@@ -11,32 +11,34 @@
 <div class="page-body container">
 <article class="privacy">
 	<h1>Privacy Policy</h1>
-	<p class="updated"><strong>Last updated: December 1, 2025</strong></p>
+	<p class="updated"><strong>Last updated: December 10, 2026</strong></p>
 
 	<p>At Code Puerto Rico, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains what we collect, how we use it, and the choices you have.</p>
 
 	<h2>1. Information We Collect</h2>
-	<p>We collect information to provide you with services such as coworking access, membership management, event registration, Wi-Fi access, and online interactions.</p>
+	<p>We collect information to provide software and AI development services, respond to contact inquiries, and operate our website and San Juan facility.</p>
 	<p>We may collect:</p>
 	<ul>
-		<li><strong>Contact details:</strong> name, email, phone number.</li>
-		<li><strong>Account information:</strong> login details, profile information.</li>
-		<li><strong>Billing details:</strong> payment information (processed securely through Stripe or similar services).</li>
+		<li><strong>Contact details:</strong> name, email, phone number, company, and the contents of messages you send us.</li>
+		<li><strong>Account information:</strong> login details and profile information, when you have an account with us.</li>
+		<li><strong>Billing details:</strong> payment information for client work or other paid services (processed securely through Stripe or similar providers).</li>
 		<li><strong>Usage data:</strong> pages visited, interactions with our website, cookies, and device info.</li>
-		<li><strong>Coworking data:</strong> door access logs, check-ins, and space usage (if applicable).</li>
-		<li><strong>Images:</strong> photos taken at events or on-site (only for community or promotional use, with reasonable expectations of consent).</li>
+		<li><strong>Notification preferences:</strong> event topics you asked to be notified about, when you use our notify-me form.</li>
+		<li><strong>Facility data:</strong> door access or on-site check-ins when you visit our San Juan location (if applicable).</li>
+		<li><strong>Images:</strong> photos taken on-site or at community activities (only for community or promotional use, with reasonable expectations of consent).</li>
 	</ul>
 	<p>We do not sell personal data.</p>
 
 	<h2>2. How We Use Your Information</h2>
 	<p>We use your information to:</p>
 	<ul>
-		<li>Provide and manage coworking memberships and services.</li>
-		<li>Process payments and invoices.</li>
+		<li>Respond to project and contact inquiries and manage client work.</li>
+		<li>Process payments and invoices for our services.</li>
+		<li>Send notifications you requested about community activities.</li>
 		<li>Send important updates about your account or our services.</li>
 		<li>Improve our website and user experience.</li>
 		<li>Maintain security of our facilities and systems.</li>
-		<li>Communicate about events, community activities, or promotions (you can opt out anytime).</li>
+		<li>Communicate about community activities or promotions (you can opt out anytime).</li>
 	</ul>
 
 	<h2>3. Sharing Your Information</h2>

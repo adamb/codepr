@@ -25,7 +25,7 @@ SvelteKit 2.x website for Code Puerto Rico, migrated from Odoo.
 | `/upcoming-events` | Demo Days, past events, recurring meetups, community opportunities |
 | `/workshops` | Workshop listings |
 | `/workshops/linux-workshop` | Linux installation workshop details |
-| `/pricing` | Virtual office, meeting room, event space pricing |
+| `/pricing` | 301 → `/` — retired pricing page |
 | `/blog` | Blog index |
 | `/blog/1/what-does-a-developer-actually-need-to-succeed-in-the-age-of-ai-1` | AI panel event recap |
 | `/privacy-policy` | Privacy policy |
@@ -79,7 +79,6 @@ These are expected for a static SvelteKit mirror:
 - **Social links:** preview links directly to `instagram.com/code_puertorico` and the Facebook Page (`facebook.com/profile.php?id=61564742363745`); production routes through `/website/social/*` redirects.
 - **Assets:** local `/images/...` and `/team/...` paths instead of Odoo `/web/image/...` URLs.
 - **Forms:** event notification and contact forms are static; production submits through Odoo workflows.
-- **Pricing:** preview uses concise plan summaries; production includes detailed bullet lists per plan.
 - **Upcoming Events:** registration email and a few section headings differ slightly, but event data matches.
 - **Blog article:** substance and panelists match; some heading order and wording differ.
 

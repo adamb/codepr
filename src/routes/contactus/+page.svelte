@@ -1,7 +1,7 @@
 <script lang="ts">
 	import SEO from '$lib/SEO.svelte';
 	import { page } from '$app/state';
-	import { developmentInquiries, workspaceInquiries, generalInquiry } from '$lib/content';
+	import { developmentInquiries, generalInquiry } from '$lib/content';
 	import type { ActionData } from './$types';
 
 	interface Props {
@@ -10,20 +10,20 @@
 
 	let { form }: Props = $props();
 
-	// Links such as /contactus?inquiry=host-an-event preselect the inquiry type.
+	// Links such as /contactus?inquiry=custom-software preselect the inquiry type.
 	const selectedInquiry = $derived(form?.values?.inquiry ?? page.url.searchParams.get('inquiry') ?? '');
 </script>
 
 <SEO
 	title="Start a Software Project or Contact Us"
-	description="Tell Code Puerto Rico about your software, AI or integration project, or ask about meeting and event space in San Juan. We respond within one business day."
+	description="Tell Code Puerto Rico about your software, AI or integration project. We respond within one business day."
 	canonical="https://code.pr/contactus"
 />
 
 <section class="page-hero">
 	<div class="container">
 		<h1>Start a Project or Get in Touch</h1>
-		<p class="page-lead">Tell us about your software or AI project, or ask about meeting space and events in San Juan. We respond within one business day.</p>
+		<p class="page-lead">Tell us about your software or AI project. We respond within one business day.</p>
 	</div>
 </section>
 
@@ -121,16 +121,9 @@
 					<label for="inquiry">What can we help with? *</label>
 					<select id="inquiry" name="inquiry" required>
 						<option value="" disabled selected={selectedInquiry === ''}>Select a project or inquiry type</option>
-						<optgroup label="Software &amp; AI development">
-							{#each developmentInquiries as type}
-								<option value={type.value} selected={selectedInquiry === type.value}>{type.label}</option>
-							{/each}
-						</optgroup>
-						<optgroup label="Meeting &amp; events">
-							{#each workspaceInquiries as type}
-								<option value={type.value} selected={selectedInquiry === type.value}>{type.label}</option>
-							{/each}
-						</optgroup>
+						{#each developmentInquiries as type}
+							<option value={type.value} selected={selectedInquiry === type.value}>{type.label}</option>
+						{/each}
 						<option value={generalInquiry.value} selected={selectedInquiry === generalInquiry.value}>{generalInquiry.label}</option>
 					</select>
 				</div>

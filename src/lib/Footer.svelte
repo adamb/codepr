@@ -35,8 +35,6 @@
 			<div class="footer-nav">
 				<h4>Community</h4>
 				<ul>
-					<li><a href="/pricing">Meeting &amp; Event Space</a></li>
-					<li><a href="/contactus?inquiry=host-an-event">Host an Event</a></li>
 					<li><a href="/upcoming-events">Events</a></li>
 					<li><a href="/workshops">Workshops</a></li>
 					<li><a href="https://www.holbertonschoolpr.com" target="_blank" rel="noopener">Holberton Coding School PR</a></li>
