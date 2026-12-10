@@ -16,14 +16,14 @@
 
 <SEO
 	title="Start a Software Project or Contact Us"
-	description="Tell Code Puerto Rico about your software, AI or integration project, or ask about desks and event space in San Juan. We respond within one business day."
+	description="Tell Code Puerto Rico about your software, AI or integration project, or ask about meeting and event space in San Juan. We respond within one business day."
 	canonical="https://code.pr/contactus"
 />
 
 <section class="page-hero">
 	<div class="container">
 		<h1>Start a Project or Get in Touch</h1>
-		<p class="page-lead">Tell us about your software or AI project, or ask about workspace and events in San Juan. We respond within one business day.</p>
+		<p class="page-lead">Tell us about your software or AI project, or ask about meeting space and events in San Juan. We respond within one business day.</p>
 	</div>
 </section>
 
@@ -126,7 +126,7 @@
 								<option value={type.value} selected={selectedInquiry === type.value}>{type.label}</option>
 							{/each}
 						</optgroup>
-						<optgroup label="Workspace &amp; events">
+						<optgroup label="Meeting &amp; events">
 							{#each workspaceInquiries as type}
 								<option value={type.value} selected={selectedInquiry === type.value}>{type.label}</option>
 							{/each}

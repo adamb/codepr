@@ -136,9 +136,8 @@ export const developmentInquiries: InquiryType[] = [
 ];
 
 export const workspaceInquiries: InquiryType[] = [
-	{ value: 'rent-a-desk', label: 'Rent a desk' },
 	{ value: 'host-an-event', label: 'Host an event' },
-	{ value: 'workspace', label: 'Ask about workspace' }
+	{ value: 'workspace', label: 'Ask about meeting or event space' }
 ];
 
 export const generalInquiry: InquiryType = { value: 'general', label: 'General question' };

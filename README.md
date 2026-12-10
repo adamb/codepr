@@ -25,7 +25,7 @@ SvelteKit 2.x website for Code Puerto Rico, migrated from Odoo.
 | `/upcoming-events` | Demo Days, past events, recurring meetups, community opportunities |
 | `/workshops` | Workshop listings |
 | `/workshops/linux-workshop` | Linux installation workshop details |
-| `/pricing` | Coworking, virtual office, event space pricing |
+| `/pricing` | Virtual office, meeting room, event space pricing |
 | `/blog` | Blog index |
 | `/blog/1/what-does-a-developer-actually-need-to-succeed-in-the-age-of-ai-1` | AI panel event recap |
 | `/privacy-policy` | Privacy policy |

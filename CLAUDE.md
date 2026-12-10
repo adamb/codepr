@@ -131,7 +131,7 @@ Note: `mail.mail.send` returns `None`, which Odoo can't marshal back over XML-RP
 
 ## Positioning and content
 
-Primary story: software & AI development from San Juan (`/development`, homepage hero). Workspace/events (`/space`, `/pricing`) is secondary; Holberton and workshops are presented as education/community, separate from development. Shared service and project copy lives in `src/lib/content.ts` — only add claims the operation can back up. `/agency` 301-redirects to `/development`.
+Primary story: software & AI development from San Juan (`/development`, homepage hero). Meeting/event space (`/pricing`) is secondary; Holberton and workshops are presented as education/community, separate from development. Shared service and project copy lives in `src/lib/content.ts` — only add claims the operation can back up. `/agency` 301-redirects to `/development`. `/space` 301-redirects to `/pricing` (desks no longer offered).
 
 ## Design System
 

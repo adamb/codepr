@@ -11,7 +11,7 @@
 		url: 'https://code.pr/',
 		logo: 'https://code.pr/images/logo.webp',
 		description:
-			'Software and AI development company and technology hub in San Juan, Puerto Rico. Builds custom software, AI-enabled systems and integrations with Puerto Rico-based engineers, and operates workspace and event space.',
+			'Software and AI development company and technology hub in San Juan, Puerto Rico. Builds custom software, AI-enabled systems and integrations with Puerto Rico-based engineers, and hosts meeting and event space.',
 		email: 'info@code.pr',
 		telephone: '+1-787-296-9300',
 		address: {
@@ -41,7 +41,7 @@
 
 <SEO
 	title="Software & AI Development in Puerto Rico | Code Puerto Rico"
-	description="Custom software, AI applications and integrations built by Puerto Rico-based engineers from our San Juan tech hub, plus coworking, meeting and event space."
+	description="Custom software, AI applications and integrations built by Puerto Rico-based engineers from our San Juan tech hub, plus meeting and event space."
 	canonical="https://code.pr/"
 	{jsonLd}
 />
@@ -62,8 +62,8 @@
 				<a href="/development" class="btn btn-lg btn-ghost-white">See what we build</a>
 			</p>
 			<p class="hero-meta">
-				Built in San Juan · 1550 PR-25 · Also home to a
-				<a href="/space">workspace and event space</a>
+				Built in San Juan · 1550 PR-25 · Also home to
+				<a href="/pricing">meeting and event space</a>
 			</p>
 		</div>
 	</div>
@@ -199,28 +199,26 @@
 	</div>
 </section>
 
-<!-- Workspace (secondary) -->
+<!-- Meeting & event space (secondary) -->
 <section class="workspace">
 	<div class="container workspace-inner">
 		<div class="workspace-text">
 			<p class="eyebrow">Our San Juan home</p>
-			<h2>Work, Meet &amp; Build in San Juan</h2>
+			<h2>Meet &amp; Host Events in San Juan</h2>
 			<p>
 				Code Puerto Rico combines a software development team with a physical tech hub in San
-				Juan. In addition to our development team, we operate a flexible technology workspace with
-				floating desks, meeting space, and event capacity for groups of up to 75
-				people.
+				Juan. Beyond our engineering practice, we offer meeting space and event capacity for
+				groups of up to 75 people.
 			</p>
 			<p class="workspace-actions">
-				<a href="/pricing" class="btn btn-outline">Rent a Desk</a>
+				<a href="/pricing" class="btn btn-outline">Meeting &amp; Event Pricing</a>
 				<a href="/contactus?inquiry=host-an-event" class="btn btn-outline">Host an Event</a>
-				<a href="/space" class="btn btn-outline">View Workspace</a>
 			</p>
 		</div>
 		<ul class="workspace-facts">
-			<li><strong>Floating desks</strong> for developers, founders and remote teams</li>
 			<li><strong>Meeting space</strong> for client sessions and workshops</li>
 			<li><strong>Event space</strong> for groups of up to 75</li>
+			<li><strong>Tech hub</strong> shared with Holberton Coding School Puerto Rico</li>
 		</ul>
 	</div>
 </section>

@@ -33,10 +33,9 @@
 			</div>
 
 			<div class="footer-nav">
-				<h4>Workspace &amp; Community</h4>
+				<h4>Community</h4>
 				<ul>
-					<li><a href="/space">Workspace in San Juan</a></li>
-					<li><a href="/pricing">Pricing</a></li>
+					<li><a href="/pricing">Meeting &amp; Event Space</a></li>
 					<li><a href="/contactus?inquiry=host-an-event">Host an Event</a></li>
 					<li><a href="/upcoming-events">Events</a></li>
 					<li><a href="/workshops">Workshops</a></li>

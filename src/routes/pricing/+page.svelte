@@ -9,26 +9,7 @@
 			stripe: 'https://buy.stripe.com/28E4gz1CV7q48H23A45c400',
 			cta: 'Get Virtual Office',
 			description:
-				'A professional San Juan business address, mail and package handling, arrival alerts, and secure storage until pickup. Build a local Puerto Rico presence without a physical desk.'
-		},
-		{
-			name: 'Hot Desk',
-			price: '$249',
-			period: '/ month',
-			stripe: 'https://buy.stripe.com/bJe7sLgxPh0E4qMdaE5c401',
-			cta: 'Join Hot Desk',
-			description:
-				'Open-desk access in Santurce, kitchen and lounge use, fast Wi-Fi, ample power, plus monthly meeting-room credit. Built for freelancers, founders, and remote workers.'
-		},
-		{
-			name: 'Hot Desk + Virtual Office',
-			price: '$299',
-			period: '/ month',
-			stripe: 'https://buy.stripe.com/3cI8wPftL9yc1eA3A45c402',
-			cta: 'Join the Combo',
-			description:
-				'The best of both plans: hot-desk access plus a professional business address, extra conference-room credit, and priority booking for meetings and events.',
-			featured: true
+				'A professional San Juan business address, mail and package handling, arrival alerts, and secure storage until pickup. Build a local Puerto Rico presence without a physical office.'
 		},
 		{
 			name: 'Conference Room',
@@ -37,7 +18,8 @@
 			stripe: 'https://buy.stripe.com/eVq5kD3L3bGk8H2gmQ5c403',
 			cta: 'Book Now',
 			description:
-				'Meeting room for up to 10 people with Wi-Fi, a large flat-screen, complimentary coffee and water, and a board-room setup. Eight-hour daily cap.'
+				'Meeting room for up to 10 people with Wi-Fi, a large flat-screen, complimentary coffee and water, and a board-room setup. Eight-hour daily cap.',
+			featured: true
 		},
 		{
 			name: 'Event Space',
@@ -47,29 +29,20 @@
 			cta: 'Book Now',
 			description:
 				'Large venue for up to 75 guests with projector and A/V equipment, adaptable layout, and on-site support for workshops, panels, and similar events.'
-		},
-		{
-			name: 'Holberton Grad',
-			price: '$24',
-			period: '/ month',
-			stripe: 'https://buy.stripe.com/bJe8wP0yRcKoe1m7Qk5c405',
-			cta: 'Join Us',
-			description:
-				'Discounted hot-desk membership for Holberton graduates, with gigabit Wi-Fi and weekday access from morning to early evening.'
 		}
 	];
 </script>
 
 <SEO
-	title="Coworking & Event Space Pricing in San Juan"
-	description="Hot desk, virtual office, meeting room and event space pricing at Code Puerto Rico's tech hub in San Juan, Puerto Rico."
+	title="Meeting & Event Space Pricing in San Juan"
+	description="Virtual office, meeting room and event space pricing at Code Puerto Rico's tech hub in San Juan, Puerto Rico."
 	canonical="https://code.pr/pricing"
 />
 
 <section class="page-hero">
 	<div class="container">
 		<h1>Pricing</h1>
-		<p class="page-lead">Flexible desks, meeting space and event space at our San Juan tech hub. <a href="/space">About the workspace →</a></p>
+		<p class="page-lead">Meeting space and event space at our San Juan tech hub.</p>
 	</div>
 </section>
 
@@ -94,21 +67,8 @@
 			</div>
 		</section>
 
-		<section class="day-pass-section">
-			<div class="day-pass">
-				<div class="day-pass-text">
-					<h3>Day Pass</h3>
-					<p>Just visiting Puerto Rico? Work from our San Juan space for the day.</p>
-				</div>
-				<div class="day-pass-right">
-					<span class="day-price">$40 <span class="day-period">/ day</span></span>
-					<a href="https://buy.stripe.com/bJe4gz2GZeSw0aweeI5c406" target="_blank" rel="noopener" class="plan-btn">Buy Day Pass →</a>
-				</div>
-			</div>
-		</section>
-
 		<section class="contact-cta">
-			<p>Questions about which plan is right for you, or planning an event? <a href="/contactus?inquiry=workspace">Ask about workspace →</a> · Looking for software or AI development? <a href="/development">See Code PR Development →</a></p>
+			<p>Questions about booking, or planning an event? <a href="/contactus?inquiry=workspace">Ask about meeting or event space →</a> · Looking for software or AI development? <a href="/development">See Code PR Development →</a></p>
 		</section>
 	</div>
 </div>
@@ -207,54 +167,6 @@
 		text-decoration: none;
 	}
 
-	/* Day pass */
-	.day-pass-section {
-		margin-bottom: 2rem;
-	}
-
-	.day-pass {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: 2rem;
-		padding: 1.75rem 2rem;
-		background: var(--color-dark);
-		border-radius: var(--radius-lg);
-	}
-
-	.day-pass-text h3 {
-		color: #fff;
-		font-size: 1.25rem;
-		margin-bottom: 0.375rem;
-	}
-
-	.day-pass-text p {
-		color: rgba(255, 255, 255, 0.6);
-		font-size: 0.9rem;
-		margin: 0;
-	}
-
-	.day-pass-right {
-		display: flex;
-		align-items: center;
-		gap: 1.5rem;
-		flex-shrink: 0;
-	}
-
-	.day-price {
-		font-family: var(--font-headings);
-		font-size: 1.75rem;
-		font-weight: 800;
-		color: var(--color-primary);
-		letter-spacing: -0.02em;
-	}
-
-	.day-period {
-		font-size: 0.875rem;
-		color: rgba(255, 255, 255, 0.5);
-		font-weight: 400;
-	}
-
 	.contact-cta {
 		text-align: center;
 		padding: 1.5rem 0;
@@ -279,11 +191,6 @@
 	@media (max-width: 600px) {
 		.plans-grid {
 			grid-template-columns: 1fr;
-		}
-
-		.day-pass {
-			flex-direction: column;
-			align-items: flex-start;
 		}
 	}
 </style>

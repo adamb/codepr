@@ -26,7 +26,7 @@
 
 	const siteName = 'Code Puerto Rico';
 	const defaultDescription =
-		'Software and AI development from San Juan, Puerto Rico, plus a tech hub with workspace and events.';
+		'Software and AI development from San Juan, Puerto Rico, plus a tech hub with meeting and event space.';
 	const defaultImage = 'https://code.pr/images/code-pr-big.webp';
 	const fullTitle = $derived(
 		title === siteName || title.includes(siteName) ? title : `${title} | ${siteName}`

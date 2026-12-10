@@ -54,8 +54,8 @@
 						</thead>
 						<tbody>
 							<tr>
-								<td data-label="Event"><strong>Demo Day — Cohort 29</strong></td>
-								<td data-label="Date & Time"><strong>Friday, November 13, 2026</strong><br />9:00 AM – 12:00 PM</td>
+								<td data-label="Event"><strong>Demo Day — Cohort 30</strong></td>
+								<td data-label="Date & Time"><strong>Friday, April 23, 2027</strong><br />9:00 AM – 12:00 PM</td>
 								<td data-label="Location"><a href="https://maps.app.goo.gl/e6p69iQqdQpftG4g9" target="_blank" rel="noopener">Code Puerto Rico, San Juan</a></td>
 								<td data-label="Admission">Free</td>
 								<td data-label="Registration">Email info@code.pr</td>
@@ -84,6 +84,13 @@
 							</tr>
 						</thead>
 						<tbody>
+							<tr>
+								<td data-label="Event"><strong>Demo Day — Cohort 29</strong></td>
+								<td data-label="Date & Time">Friday, November 13, 2026 · 9:00 AM – 12:00 PM</td>
+								<td data-label="Location"><a href="https://maps.app.goo.gl/e6p69iQqdQpftG4g9" target="_blank" rel="noopener">Code Puerto Rico, San Juan</a></td>
+								<td data-label="Admission">Free</td>
+								<td data-label="Link">—</td>
+							</tr>
 							<tr>
 								<td data-label="Event"><strong><a href="https://www.caribbeansummit.ai/en#sponsors" target="_blank" rel="noopener">Caribbean AI Summit 2026</a></strong><br />Code Puerto Rico was a sponsor</td>
 								<td data-label="Date & Time">Fri–Sat, Oct 9–10, 2026</td>

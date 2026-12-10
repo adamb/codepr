@@ -6,7 +6,6 @@
 
 	const nav = [
 		{ label: 'Development', href: '/development' },
-		{ label: 'Workspace', href: '/space' },
 		{ label: 'Events', href: '/upcoming-events' },
 		{ label: 'Blog', href: '/blog' },
 		{ label: 'About', href: '/about-us' }

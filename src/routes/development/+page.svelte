@@ -331,7 +331,7 @@ function deliverProject(client) {
 			<p>
 				<a href="https://www.holbertonschoolpr.com" target="_blank" rel="noopener">Holberton Coding School Puerto Rico →</a><br />
 				<a href="/workshops">Community workshops →</a><br />
-				<a href="/space">Workspace &amp; event space in San Juan →</a>
+				<a href="/pricing">Meeting &amp; event space in San Juan →</a>
 			</p>
 		</div>
 	</section>
